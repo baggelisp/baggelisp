@@ -49,7 +49,6 @@ These days I build **React 19** front ends, **.NET 9/10** APIs and **streaming A
 
 | Company | Role | When |
 |---|---|---|
-| Innovation Philosophy (AU, remote) | Contract Full-Stack Engineer: AI aged-care SaaS, Helfy, EvZin | 2026 |
 | LANGaware | Senior Software Engineer: AI speech-analysis health-tech | 2024 – 2026 |
 | Betsson Group | Software Engineer: betting platform, micro front-ends | 2023 – 2024 |
 | ARHS Developments | Analyst Programmer: enterprise apps for Proximus | 2022 – 2023 |
