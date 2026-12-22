@@ -2,6 +2,7 @@
 <h3 align="center">Senior Front-End / Full-Stack Engineer · React · TypeScript · .NET · AI features</h3>
 
 <p align="center">
+  🏷️ Co-founder & CTO at <a href="https://habulo.com/">Habulo</a> &nbsp;|&nbsp;
   📍 Athens, Greece · open to relocation &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/vangelis-spathonis-a16b80146">LinkedIn</a>
 </p>
@@ -13,6 +14,7 @@ These days I build **React 19** front ends, **.NET 9/10** APIs and **streaming A
 
 ### ✨ Highlights
 
+- 🏷️ **Co-founder & CTO of [Habulo](https://habulo.com/)**, digital loyalty and stamp cards in Apple & Google Wallet, with offers on the lock screen and no app to install.
 - 🚀 **Founded [asteia-status.gr](https://asteia-status.gr)** as a teenager and grew it to **500k monthly visits** at peak and **16M total visits**, with no paid ads. It ran on SEO and automation I wrote.
 - 🤖 Built an **AI document wizard** with streaming LLM output (Azure OpenAI, Microsoft Agent Framework), plus RAG and semantic search over vector search in SQL Server.
 - 🧩 Set up a company's **first micro front-end architecture** (Single-SPA), and later built shared Angular + Stencil components in a micro front-end setup at **Betsson**.
@@ -49,6 +51,7 @@ These days I build **React 19** front ends, **.NET 9/10** APIs and **streaming A
 
 | Company | Role | When |
 |---|---|---|
+| [Habulo](https://habulo.com/) | Co-founder & CTO: digital loyalty cards in Apple & Google Wallet | Now |
 | LANGaware | Senior Software Engineer: AI speech-analysis health-tech | 2024 – 2026 |
 | Betsson Group | Software Engineer: betting platform, micro front-ends | 2023 – 2024 |
 | ARHS Developments | Analyst Programmer: enterprise apps for Proximus | 2022 – 2023 |
