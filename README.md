@@ -51,7 +51,6 @@ These days I build **React 19** front ends, **.NET 9/10** APIs and **streaming A
 
 | Company | Role | When |
 |---|---|---|
-| [Habulo](https://habulo.com/) | Co-founder & CTO: digital loyalty cards in Apple & Google Wallet | Now |
 | LANGaware | Senior Software Engineer: AI speech-analysis health-tech | 2024 – 2026 |
 | Betsson Group | Software Engineer: betting platform, micro front-ends | 2023 – 2024 |
 | ARHS Developments | Analyst Programmer: enterprise apps for Proximus | 2022 – 2023 |
